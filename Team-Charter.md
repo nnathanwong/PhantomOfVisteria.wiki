@@ -91,9 +91,3 @@ There less team problems in this sprint because the team learned how to manage m
 A technical issue we had was that enemy following was not working but with a lot of time and effort this issue was resolved.
 
 No revisions were made to the team charter.
-
-**02/14/2024 - Sprint 1**
-
-Summary of conversation
-
-List of revisions made to the charter
