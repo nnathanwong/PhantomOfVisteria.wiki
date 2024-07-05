@@ -1,0 +1,9 @@
+**Turn-Based Combat Done Right by Undergrads of Drexel**
+
+Press release: Haven’t played a turn-based RPG since you were still living in your parents’ homes, right? A group of four Drexel students devoted several weeks of focused effort to creating a game that follows the style of role-playing games that many enjoyed playing in the 90s. It takes place in a fantasy landscape, where the player can command up to four characters of varying skills who can attack enemies or support fellow allies with healing or buffs. Throughout the game, the player must journey through multiple dungeons that progress the story and test their strength as a team. However, the dungeon comes with a price to pay. Through buffs or debuffs, each dungeon ends with a boss fight in which players will need to develop a different strategy to achieve victory. Adventure awaits in the world of Visteria, so grab your sword, wand, or bow, and get ready for a journey you will never forget.
+
+**Pitch**
+
+This game implements a unique design to role-playing games that many enjoyed playing in the 90s. It is based on a turn-based combat system where the player can command up to four characters to attack enemies that will advance upon the player after each turn. Players will need to defeat all enemies in a battle before one reaches a party member. Throughout the game, the player must journey through a dungeon that tests the player's strategy. However, the dungeon is not so easily traversable. Specifically, the dungeon ends with a boss fight in which players will need to develop different strategies to achieve victory.
+
+Signatures: Dewei Su, Nathan Wong, Aaron Ndow, Aidan Winters
