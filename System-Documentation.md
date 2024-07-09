@@ -1,6 +1,6 @@
 **Introduction**
 
-Hello! This documentation is supposed to tell you all your system requirements to run this game as well as any error or bugs you many encounter (to our knowledge)! In order to run Phantom of Visteria, you must have Godot 4 downloaded.
+Hello! This documentation details all the system requirements for _Phantom of Visteria_ and any possible bugs! To run _Phantom of Visteria_, you must downloaded Godot 4.
 
 **Hardware Minimum Requirements**
 
